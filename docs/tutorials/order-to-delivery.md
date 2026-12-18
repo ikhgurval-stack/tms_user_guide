@@ -19,11 +19,11 @@ Web TMS, Driver App болон Store App-д ажиллах хэрэглэгчи�
 | 5 | Тээвэрлэгчийг шалгах | [B2C_TEST01] B2C_TEST |
 | 6 | Тээврийн хэрэгслийг шалгах | Toyota Vitz / 1018УБА |
 | 7 | Жолоочийг шалгах | [B2C-DRV05] Мөнхөө |
-| 8 | Тээврийн захиалгыг шалгах | [2 захиалга / 2 хүргэлтийн цэг](../transportation-order/create-order.md) |
-| 9 | Intelligent Dispatch ашиглах | [Ухаалаг төлөвлөлт](../planning/smart-plan.md) |
-| 10 | Тээврийн төлөвлөгөөг шалгаж, хүргэлтийн даалгавар үүсгэх | 2 цэг, 9.547 km, 47 min |
-| 11 | Тээврийн хэрэгсэл, жолооч оноох | [Тээврийн хэрэгсэл](../dispatch/assign-vehicle.md), [жолооч](../dispatch/assign-driver.md) |
-| 12 | Хүргэлтийн даалгаврыг нийтлэх | [Driver App-ийн Current хэсэгт харагдана](../dispatch/publish.md) |
+| 8 | Тээврийн захиалгыг шалгах | [Тээврийн захиалга](../transportation-order/overview.md): 2 захиалга, 2 хүргэх цэг |
+| 9 | Smart Scheduling ашиглах | [Ухаалаг төлөвлөлт](../planning/smart-plan.md) |
+| 10 | Тээврийн төлөвлөгөөг шалгаж нийтлэх, хүргэлтийн даалгавар үүсгэх | [Transport Plan](../planning/overview.md): 2 цэг, 9.547 km, 47 min |
+| 11 | Машин, жолооч оноох | [Transport Plan](../planning/overview.md) дэлгэцэд онооно. Даалгаврын машин, жолоочийг [Modify vehicle](../dispatch/publish.md#modify-vehicle) товчоор солино. |
+| 12 | Хүргэлтийн даалгаврыг нийтлэх | [Publish task](../dispatch/publish.md#publish-task): жолоочийн аппын **Current** хэсэгт харагдана |
 | 13 | Ачилтын цэгт ирснээ баталгаажуулах | [Driver App](../execution/index.md): Arrival Confirmation |
 | 14 | Ачилт баталгаажуулах | Confirm Loading |
 | 15 | Ачилтын гарын үсэг зурах | Loading Confirmation Signature → Awaiting Delivery |

@@ -117,9 +117,9 @@ UI дээр **User → Work Organization → User Role** холбоо хараг
 
 ### Тестийн үр дүнтэй тулгах
 
-1. Нийтэлсэн даалгавар Driver App-ийн Current хэсэгт харагдсан эсэх: [даалгавар нийтлэх](../dispatch/publish.md).
-2. **qqB2C-DP-032** Store хэрэглэгчийн Receipt List → Received: [Store App](../execution/store-app.md).
-3. Store App-аас илгээсэн үнэлгээний Web үр дүн: [үнэлгээ шалгах](../execution/store-app.md#3-web-tms).
+1. Нийтэлсэн даалгавар Driver App-ийн Current хэсэгт харагдсан эсэх: [даалгавар нийтлэх](../dispatch/publish.md#publish-task).
+2. **qqB2C-DP-032** Store хэрэглэгчийн Receipt List → Received: [Store App](../execution/store-app.md#receipt).
+3. Store App-аас илгээсэн үнэлгээний Web үр дүн: [үнэлгээ шалгах](../execution/store-app.md#web-check).
 
 [Role-д хэрэглэгч нэмэх зураг](role-management.md#add-user)-т B2C-DRV05 нь Code болон Employee number баганад харагдана. Энэ нь нэвтрэх нэр, нууц үгийн дүрмийг батлахгүй.
 

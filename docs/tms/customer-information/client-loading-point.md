@@ -100,4 +100,4 @@
 
 ## Дараагийн алхам
 
-[Хүргэлтийн цэг бүртгэх](client-delivery-point.md) → [Тээврийн захиалгын өгөгдөл шалгах](../../transportation-order/create-order.md).
+[Хүргэлтийн цэг бүртгэх](client-delivery-point.md) → [Тээврийн захиалга бүртгэх](../../transportation-order/overview.md).

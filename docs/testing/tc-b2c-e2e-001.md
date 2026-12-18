@@ -10,7 +10,7 @@
 | Expected | Урсгал дуусаж, холбогдох эцсийн төлөвүүд Completed/Approved болох |
 | Actual | PASS — хэрэглэгчийн өгсөн гүйцэтгэсэн тестийн үр дүн |
 | Эх сурвалж | Documentation шинэчлэх хүсэлтэд өгсөн TC-B2C-E2E-001-ийн батлагдсан тестийн мэдээлэл |
-| Нотолгооны байдал | 20 annotated PNG-г гарын авлагад оруулсан; зураг бүрийн байрлал болон дутуу нотолгоог доор тэмдэглэсэн |
+| Нотолгооны байдал | Тестийн 20 зургаас 17-г гарын авлагад үлдээсэн; 01, 02, 17-г ижил дэлгэцийн шинэ зургаар сольсон. Зураг бүрийн байрлал болон дутуу нотолгоог доор тэмдэглэсэн |
 
 Энэ нь өмнө гүйцэтгэсэн тестийн бүртгэл. Documentation шинэчлэх явцад TMS дээр дахин тест ажиллуулаагүй. Тестийн огноо, орчны хувилбар, гүйцэтгэгчийг эх сурвалжид тусад нь өгөөгүй; баримтын дугаараас таамаглан нөхөөгүй.
 
@@ -60,9 +60,9 @@
 
 | Screenshot | Markdown file | Section |
 |---|---|---|
-| [01-transportation-plan-success.png](../assets/screenshots/tc-b2c-e2e-001/01-transportation-plan-success.png) | [planning/smart-plan.md](../planning/smart-plan.md) | Алхамууд: төлөвлөгөө шалгах |
-| [02-delivery-task-driver-assigned.png](../assets/screenshots/tc-b2c-e2e-001/02-delivery-task-driver-assigned.png) | [dispatch/assign-driver.md](../dispatch/assign-driver.md) | Алхамууд: оноолтыг шалгах |
-| [03-driver-current-task.png](../assets/screenshots/tc-b2c-e2e-001/03-driver-current-task.png) | [dispatch/publish.md](../dispatch/publish.md) | Алхамууд: Current хэсэгт шалгах |
+| 01-transportation-plan-success.png | [planning/overview.md](../planning/overview.md#details) | Ижил дэлгэцийн шинэ зургаар (Transport Plan дэлгэрэнгүй) сольсон |
+| 02-delivery-task-driver-assigned.png | [dispatch/publish.md](../dispatch/publish.md#delivery-task-detail) | Ижил дэлгэцийн зургаар (Delivery Task дэлгэрэнгүй) сольсон |
+| [03-driver-current-task.png](../assets/screenshots/tc-b2c-e2e-001/03-driver-current-task.png) | [execution/index.md](../execution/index.md) | 1. Ачилтын цэгт ирэх, ачилт баталгаажуулах |
 | [04-loading-confirmation.png](../assets/screenshots/tc-b2c-e2e-001/04-loading-confirmation.png) | [execution/index.md](../execution/index.md) | 1. Ачилтын цэгт ирэх, ачилт баталгаажуулах |
 | [05-loading-signature.png](../assets/screenshots/tc-b2c-e2e-001/05-loading-signature.png) | [execution/index.md](../execution/index.md) | 1. Ачилтын цэгт ирэх, ачилт баталгаажуулах |
 | [06-awaiting-delivery-dp032.png](../assets/screenshots/tc-b2c-e2e-001/06-awaiting-delivery-dp032.png) | [execution/index.md](../execution/index.md) | 1. Ачилтын цэгт ирэх, ачилт баталгаажуулах |
@@ -76,7 +76,7 @@
 | [14-driver-completed-task-list.png](../assets/screenshots/tc-b2c-e2e-001/14-driver-completed-task-list.png) | [execution/index.md](../execution/index.md) | 5. Web захиалга болон дууссан даалгавруудыг шалгах |
 | [15-store-receipt.png](../assets/screenshots/tc-b2c-e2e-001/15-store-receipt.png) | [execution/store-app.md](../execution/store-app.md) | 1. Хүлээн авалтыг шалгах |
 | [16-store-evaluation.png](../assets/screenshots/tc-b2c-e2e-001/16-store-evaluation.png) | [execution/store-app.md](../execution/store-app.md) | 2. Тээврийн үнэлгээ илгээх |
-| [17-web-transport-evaluation.png](../assets/screenshots/tc-b2c-e2e-001/17-web-transport-evaluation.png) | [execution/store-app.md](../execution/store-app.md) | 3. Web TMS дээр үнэлгээг шалгах |
+| 17-web-transport-evaluation.png | [tms/transportation-management/transportation-evaluation.md](../tms/transportation-management/transportation-evaluation.md) | Ижил дэлгэцийн шинэ зургаар (Transportation Evaluation) сольсон |
 | [18-cost-agreement-mismatch.png](../assets/screenshots/tc-b2c-e2e-001/18-cost-agreement-mismatch.png) | [reference/cost-settlement.md](../reference/cost-settlement.md) | Анхаарах зүйл |
 | [19-cost-calculation-10000.png](../assets/screenshots/tc-b2c-e2e-001/19-cost-calculation-10000.png) | [reference/cost-settlement.md](../reference/cost-settlement.md) | Тооцоолсон төлбөр — ¥10,000; эх зураг нь Анхаарах зүйл хэсэгт холбоостой |
 | [20-expense-bill-approved.png](../assets/screenshots/tc-b2c-e2e-001/20-expense-bill-approved.png) | [reference/cost-settlement.md](../reference/cost-settlement.md) | Жагсаалтаас баримт хайх; эх зураг нь Анхаарах зүйл хэсэгт холбоостой |

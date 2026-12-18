@@ -13,12 +13,15 @@
 ## Ажлын дараалал
 
 1. [Үндсэн өгөгдөл бэлтгэх](overview.md).
-2. [Тээврийн захиалгыг шалгах](../transportation-order/create-order.md).
-3. [Ухаалаг төлөвлөлт хийх](../planning/smart-plan.md).
-4. [Тээврийн хэрэгсэл](../dispatch/assign-vehicle.md), [жолооч](../dispatch/assign-driver.md) оноож, [даалгаврыг нийтлэх](../dispatch/publish.md).
-5. [Driver App-аар ачилт, хүргэлт, сав буцаан татах ажиллагааг гүйцэтгэх](../execution/index.md).
-6. [Store App-аар хүлээн авалт, үнэлгээг шалгах](../execution/store-app.md).
-7. [Төлбөр тооцоо хийж, зардлын баримт батлах](../reference/cost-settlement.md).
+2. [Тээврийн захиалгыг шалгах](../transportation-order/overview.md).
+3. [Төлөвлөх аргаа сонгож](../planning/choose-scheduling.md), захиалгыг машинд хуваарилах.
+4. [Тээврийн төлөвлөгөөнд](../planning/overview.md) машин, жолооч оноож нийтлэх.
+5. [Хүргэлтийн даалгаврыг](../dispatch/publish.md) шалгаж нийтлэх.
+6. [Жолоочийн аппаар ачилт, хүргэлт, сав буцаан татах ажлыг гүйцэтгэх](../execution/index.md).
+7. [Дэлгүүрийн аппаар хүлээн авалт, үнэлгээг шалгах](../execution/store-app.md).
+8. [Төлбөр тооцоо хийж, зардлын баримт батлах](../reference/cost-settlement.md).
+
+Диспетчерийн өдөр тутмын ажлын дарааллыг [Тээвэрлэлтийн удирдлага](../tms/transportation-management.md#daily-workflow) хуудаснаас харна.
 
 ## Батлагдсан цэсний зам
 
@@ -27,6 +30,7 @@
 | Driver App | Current | Нийтэлсэн даалгаврыг харах |
 | Driver App | Task List → Completed | Дууссан даалгавруудыг харах |
 | Store App | Receipt List → Received | Хүлээн авсан хүргэлтийн мэдээллийг харах |
-| Web TMS | Transportation Management → Transportation Evaluation | Store App-аас илгээсэн үнэлгээг шалгах |
+| Web TMS | TMS → Transportation Management | Захиалга, төлөвлөлт, даалгавар, үнэлгээний 9 дэлгэц. [Ерөнхий ойлголт](../tms/transportation-management.md) |
+| Web TMS | Transportation Management → Transportation Evaluation | Дэлгүүрийн аппаас илгээсэн үнэлгээг шалгах |
 
 Бусад үйлдлийн дэлгэцийн нэрийг холбогдох зааварт дурдсан. Эх сурвалжид байхгүй цэсний шатлал, товчны нэрийг нэмж оруулаагүй.

@@ -8,20 +8,22 @@
 
 ## Нэр томьёо
 
-| UI нэр | Гарын авлагад ашиглах нэр |
+| Дэлгэц дээрх нэр | Гарын авлагад ашиглах нэр |
 |---|---|
-| Transportation Order | Тээврийн захиалга |
-| Intelligent Dispatch | Ухаалаг төлөвлөлт |
-| Transportation Plan | Тээврийн төлөвлөгөө |
+| Transport Order | Тээврийн захиалга |
+| Quick Scheduling | Шуурхай төлөвлөлт |
+| Route Scheduling | Маршрутаар төлөвлөх |
+| Smart Scheduling | Ухаалаг төлөвлөлт |
+| Transport Plan | Тээврийн төлөвлөгөө |
 | Delivery Task | Хүргэлтийн даалгавар |
-| Loading Point | Ачилтын цэг |
-| Delivery Point | Хүргэлтийн цэг |
+| Loading point | Ачих цэг |
+| Delivery point | Хүргэх цэг |
 | Carrier | Тээвэрлэгч |
-| Pickup Registration | Буцаан татах бүртгэл |
-| Pickup Order | Буцаан татах захиалга |
-| Pickup Task | Буцаан татах даалгавар |
-| Transport Evaluation / Transportation Evaluation | Тээврийн үнэлгээ; апп тус бүрийн UI нэрийг хадгална |
+| Pickup Registration | Савны бүртгэл |
+| Pickup Order | Авах захиалга |
+| Pickup Task | Авах даалгавар |
+| Transport Evaluation / Transportation Evaluation | Тээвэрлэлтийн үнэлгээ. Апп тус бүрийн дэлгэцийн нэрийг хадгална. |
 | Carrier Freight Agreement | Тээвэрлэгчийн тээврийн хөлсний гэрээ |
 | Carrier Expense Bill | Тээвэрлэгчийн зардлын баримт |
 
-Энэ тестийн Pickup нь сав буцаан татах ажиллагааг заана.
+Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна.

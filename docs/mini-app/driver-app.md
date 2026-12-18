@@ -1,15 +1,19 @@
-# Driver App
+# Жолоочийн апп (Driver App)
 
-[Mini App-ийн тойм](index.md)
+**Зорилго:** Жолооч нийтэлсэн даалгаврыг гар утасны аппаар хүлээн авч гүйцэтгэнэ. Энэ хуудас аппын хэсэг бүрийн зааврыг нэг дор холбоно.
 
-| Хэсэг | Одоо байгаа заавар / төлөв |
+[Гар утасны аппуудын тойм (Mini App)](index.md)
+
+| Хэсэг | Заавар |
 |---|---|
-| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх арга, талбарууд TODO. |
-| Current Task | [Нийтэлсэн даалгаврыг Current хэсэгт шалгах](../dispatch/publish.md) |
-| Loading | [Ачилтын цэгт ирэх, ачилт баталгаажуулах](../execution/index.md#1) |
-| Delivery | [Хүргэлтийн цэгүүдийг дуусгах](../execution/index.md#3) |
-| Pickup | [Сав бүртгэх](../execution/index.md#2), [буцаан татах даалгавар дуусгах](../execution/index.md#4) |
-| Completed Tasks | [Web захиалга ба Completed жагсаалтыг шалгах](../execution/index.md#5-web) |
-| Personal | TODO — үйлдэл, талбар болон дэлгэцийг баримтжуулах |
+| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх алхмын заавар хараахан бэлэн болоогүй. |
+| Current Task | [Нийтэлсэн даалгаврыг Current хэсгээс нээх](../execution/index.md#loading) |
+| Loading | [Ачих цэгт ирэх, ачилт баталгаажуулах](../execution/index.md#loading) |
+| Delivery | [Хүргэлтийг дуусгах](../execution/index.md#delivery) |
+| Pickup | [Сав бүртгэх](../execution/index.md#pickup-registration), [савыг агуулахад хүргэх](../execution/index.md#pickup-task) |
+| Completed Tasks | [Дууссан ажлыг шалгах](../execution/index.md#completed) |
+| Personal | Заавар хараахан бэлэн болоогүй. |
 
-Pickup хэсгийн одоогийн заавар нь сав буцаан татах тестийг хамарна. Бараа буцаах ажиллагааг тестлээгүй.
+Диспетчер даалгаврыг [Delivery Task](../dispatch/publish.md#publish-task) дэлгэцээс нийтэлсний дараа даалгавар аппын **Current** хэсэгт харагдана.
+
+Pickup хэсгийн заавар нь сав буцаан татах ажлыг хамарна. Бараа буцаах ажлын заавар хараахан байхгүй.

@@ -15,19 +15,22 @@
 
 Үйлдлийн заавар: [Driver App](../execution/index.md), [Store App](../execution/store-app.md), [зардлын баримт](cost-settlement.md).
 
-## Transportation Management-ийн шинэ Web зургууд
+## Тээвэрлэлтийн удирдлагын төлөв { #transportation-management }
 
-| Объект | Төлөв | Энгийн тайлбар |
+| Бүртгэл | Төлөв | Утга |
 |---|---|---|
-| Transport Order | In Transit | Захиалгын тээвэрлэлт явагдаж байна. |
-| Transport Plan | Pending release | Төлөвлөгөө үүссэн, нийтлэгдээгүй. |
-| Transport Plan | Published | Төлөвлөгөө нийтлэгдсэн. |
-| Delivery Task | Initial | Даалгавар үүссэн, нийтлэгдээгүй. |
-| Delivery Task | Shipped (Scheduled) | Шинэ тестэд Publish task-ийн дараа харагдсан. |
-| Delivery Task | Cancelled | Цуцлагдсан даалгавар; аль төлөвөөс цуцалсан нь баталгаажаагүй. |
-| Pickup Order | Initial / Completed | Эхний болон дууссан төлөвтэй тусдаа захиалгууд байна. |
-| Pickup Task | Completed | Өмнө үүссэн дууссан даалгавар байна. |
+| Transport Order | **Initial** | Төлөвлөөгүй шинэ захиалга. Жагсаалтаас засаж, цуцалж болно. |
+| Transport Order | **Planning** | Тээврийн төлөвлөгөөнд орсон, төлөвлөгөөг нийтлээгүй. |
+| Transport Order | **Planned** | Төлөвлөгөөг нийтэлж, даалгавар үүссэн. |
+| Transport Order | **In Transit** | Тээвэрлэлт явагдаж буй захиалга. |
+| Transport Plan | **Pending release** | Төлөвлөгөө үүссэн, нийтлээгүй. |
+| Transport Plan | **Published** | Төлөвлөгөө нийтлэгдсэн. |
+| Delivery Task | **Initial** | Даалгавар үүссэн, нийтлээгүй. |
+| Delivery Task | **Shipped (Scheduled)** | Даалгаврыг **Publish task** товчоор нийтэлсэн. Хүргэлт дууссан гэсэн үг биш. |
+| Delivery Task | **Cancelled** | Цуцлагдсан даалгавар. |
+| Pickup Order | **Initial**, **Completed** | Шинэ авах захиалга, дууссан авах захиалга. |
+| Pickup Task | **Initial**, **Completed** | Шинэ авах даалгавар, дууссан авах даалгавар. |
 
-Шинэ Web тестийн батлагдсан шилжилт: **Delivery Task: Initial → Publish task → Shipped (Scheduled)**. [Нийтлэх заавар](../dispatch/publish.md)-аас ижил дугаартай өмнөх/дараах зургуудыг харна.
+Хүргэлтийн даалгаврын төлөв: **Initial** → **Publish task** товч → **Shipped (Scheduled)**. Дэлгэрэнгүйг [Delivery Task](../dispatch/publish.md#publish-task) хуудаснаас харна.
 
-Plan-ийн Published ба task-ийн Shipped (Scheduled) нь өөр бүртгэлд хамаарна. Бүх төлөвийн бүх шилжилтийг энэ хүснэгтээр батлаагүй. [Нийт урсгал ба нотолгооны хүрээ](../tms/transportation-management.md).
+Төлөвлөгөөний **Published** ба даалгаврын **Shipped (Scheduled)** нь өөр бүртгэлийн төлөв. Захиалгын төлөвийг [Тээвэрлэлтийн удирдлага](../tms/transportation-management.md#order-status) хуудаснаас харна.

@@ -1,13 +1,17 @@
-# Store App
+# Дэлгүүрийн апп (Store App)
 
-[Mini App-ийн тойм](index.md)
+**Зорилго:** Дэлгүүрийн ажилтан хүргэлтийг хүлээн авч, тээврийн үнэлгээ өгнө. Энэ хуудас аппын хэсэг бүрийн зааврыг нэг дор холбоно.
 
-| Хэсэг | Одоо байгаа заавар / төлөв |
+[Гар утасны аппуудын тойм (Mini App)](index.md)
+
+| Хэсэг | Заавар |
 |---|---|
-| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нарийвчилсан алхмууд TODO. |
-| Receipt | [Receipt List → Received шалгах](../execution/store-app.md#1) |
-| Return | TODO — бараа буцаах ажиллагааны заавар, нотолгоо хүлээгдэж байна |
-| Store | TODO — дэлгүүрийн мэдээллийн хэсгийг баримтжуулах |
-| Transport Evaluation | [Үнэлгээ илгээх](../execution/store-app.md#2), [Web дээр шалгах](../execution/store-app.md#3-web-tms) |
+| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх алхмын заавар хараахан бэлэн болоогүй. |
+| Receipt | [Receipt List → Received шалгах](../execution/store-app.md#receipt) |
+| Return | Бараа буцаах заавар хараахан бэлэн болоогүй. |
+| Store | Дэлгүүрийн мэдээллийн хэсгийн заавар хараахан бэлэн болоогүй. |
+| Transport Evaluation | [Үнэлгээ илгээх](../execution/store-app.md#evaluation), [Web дээр шалгах](../execution/store-app.md#web-check) |
 
-Receipt-ийн одоогийн тестэд Store хэрэглэгч тусдаа хүлээн авалт баталгаажуулах товч дарсан гэж тэмдэглээгүй.
+Илгээсэн үнэлгээг диспетчер [Transportation Evaluation](../tms/transportation-management/transportation-evaluation.md) дэлгэцээс харна.
+
+<!-- ШАЛГАХ: дэлгүүрийн ажилтан хүлээн авалтыг тусад нь баталгаажуулах шаардлагатай эсэхийг тодруулаагүй. -->

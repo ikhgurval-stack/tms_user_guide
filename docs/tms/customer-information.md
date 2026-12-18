@@ -56,12 +56,12 @@
 
 ## Дараагийн алхам: тээврийн захиалгаас хүргэлт хүртэл
 
-[Харилцагч, цэгүүд](customer-information/client-management.md)
+[Захиалагч, цэгүүд](customer-information/client-management.md)
 → [Тээврийн захиалга](../transportation-order/overview.md)
-→ [Төлөвлөлт](../planning/overview.md)
-→ [Машин](../dispatch/assign-vehicle.md), [жолооч оноох](../dispatch/assign-driver.md)
+→ [Төлөвлөх арга сонгох](../planning/choose-scheduling.md)
+→ [Тээврийн төлөвлөгөө: машин, жолооч оноох](../planning/overview.md)
 → [Хүргэлтийн даалгавар нийтлэх](../dispatch/publish.md)
-→ [Driver App-ийн гүйцэтгэл](../execution/index.md)
-→ [Store App-ийн хүлээн авалт, үнэлгээ](../execution/store-app.md).
+→ [Жолоочийн аппын гүйцэтгэл](../execution/index.md)
+→ [Дэлгүүрийн аппын хүлээн авалт, үнэлгээ](../execution/store-app.md).
 
-Өмнөх тестээр хоёр хүргэлтийн цэгтэй захиалгуудыг төлөвлөлтөд ашигласан. Харин **Fixed Route**, **Region Division**-ийн тохиргоо тухайн төлөвлөлтөд яг хэрхэн нөлөөлсөн нь одоогийн тестээр баталгаажаагүй. [New Transport Order](../transportation-order/create-order.md)-т шинэ маягтын талбар, бөглөх алхмуудыг тайлбарласан. Хадгалалтын дараах үр дүн одоогийн зурагт байхгүй.
+Тогтмол маршрут (**Fixed Route**) нь [Route Scheduling](../planning/route-scheduling.md) төлөвлөлтөд ашиглагдана. Захиалга бүртгэх алхмыг [Тээврийн захиалга](../transportation-order/overview.md) хуудаснаас харна.

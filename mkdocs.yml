@@ -25,7 +25,6 @@ validation:
 not_in_nav: |
   /_templates/
   /index.md
-  /planning/manual-plan.md
 nav:
 - TMS:
   - Ерөнхий: tms/index.md
@@ -60,23 +59,16 @@ nav:
   - Transportation Management:
     - Ерөнхий ойлголт: tms/transportation-management.md
     - Pickup Order: tms/transportation-management/pickup-order.md
-    - Transport Order:
-      - Тойм: transportation-order/overview.md
-      - Шинээр үүсгэх: transportation-order/create-order.md
-      - Импортлох: transportation-order/import-orders.md
-      - Засварлах: transportation-order/edit-order.md
-      - Цуцлах: transportation-order/cancel-order.md
-      - Захиалгын төлөв: transportation-order/order-status.md
+    - Transport Order: transportation-order/overview.md
+    - Аль төлөвлөлтийг сонгох вэ: planning/choose-scheduling.md
     - Quick Scheduling: planning/quick-scheduling.md
     - Route Scheduling: planning/route-scheduling.md
     - Smart Scheduling: planning/smart-plan.md
     - Transport Plan: planning/overview.md
-    - Delivery Task:
-      - Жагсаалт, нийтлэх, дэлгэрэнгүй: dispatch/publish.md
-      - Тээврийн хэрэгсэл оноох: dispatch/assign-vehicle.md
-      - Жолооч оноох: dispatch/assign-driver.md
+    - Delivery Task: dispatch/publish.md
     - Pickup Task: tms/transportation-management/pickup-task.md
     - Transportation Evaluation: tms/transportation-management/transportation-evaluation.md
+    - Шалгах зүйлс, түгээмэл асуудал: troubleshooting/checks-and-troubleshooting.md
   - Cost Management:
     - Ерөнхий: tms/cost-management.md
     - Carrier Freight Agreement: tms/cost-management/carrier-freight-agreement.md

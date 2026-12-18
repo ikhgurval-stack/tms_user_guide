@@ -53,7 +53,7 @@ Transportation Management System (TMS)-ийн эцсийн хэрэглэгчи�
 
 ## Documentation Status
 
-Энэхүү гарын авлага нь UAT болон тестийн явцад боловсруулагдаж байна. B2C урсгалын тайлбарыг хэрэглэгчийн өгсөн **TC-B2C-E2E-001** тестийн үр дүнгээр шинэчилсэн. Батлагдсан алхмуудад 20 тайлбартай screenshot оруулсан. Дутуу нотолгоо болон эх сурвалжийн зөрүүг [тестийн бүртгэлд](testing/tc-b2c-e2e-001.md) тэмдэглэсэн.
+Энэхүү гарын авлага нь UAT болон тестийн явцад боловсруулагдаж байна. B2C урсгалын тайлбарыг хэрэглэгчийн өгсөн **TC-B2C-E2E-001** тестийн үр дүнгээр шинэчилсэн. Дутуу нотолгоо болон эх сурвалжийн зөрүүг [тестийн бүртгэлд](testing/tc-b2c-e2e-001.md) тэмдэглэсэн. [Тээвэрлэлтийн удирдлага](tms/transportation-management.md) хэсгийг 2026-12-17-нд шалгасан дэлгэцийн шинэ зургаар шинэчилсэн.
 
 ## Эндээс юу олох боломжтой вэ?
 
@@ -63,15 +63,15 @@ Transportation Management System (TMS)-ийн эцсийн хэрэглэгчи�
 
 ### Transportation Order
 
-[Тээврийн захиалгын тойм](transportation-order/overview.md) болон тестэд ашигласан захиалгын мэдээлэл.
+[Тээврийн захиалга](transportation-order/overview.md) бүртгэх, Excel файлаар оруулах, шалгах заавар.
 
 ### Transportation Planning
 
-[Төлөвлөлтийн тойм](planning/overview.md), [ухаалаг төлөвлөлт (Intelligent Dispatch)](planning/smart-plan.md), [гараар төлөвлөх үйлдлийн баталгаажуулалтын хүрээ](planning/manual-plan.md).
+[Тээвэрлэлтийн удирдлагын ерөнхий ойлголт](tms/transportation-management.md), [аль төлөвлөлтийг сонгох вэ](planning/choose-scheduling.md), [Quick](planning/quick-scheduling.md), [Route](planning/route-scheduling.md), [Smart](planning/smart-plan.md) Scheduling, [тээврийн төлөвлөгөө](planning/overview.md).
 
 ### Dispatch
 
-[Тээврийн хэрэгсэл оноох](dispatch/assign-vehicle.md), [жолооч оноох](dispatch/assign-driver.md), [хүргэлтийн даалгавар нийтлэх](dispatch/publish.md).
+[Хүргэлтийн даалгавар](dispatch/publish.md): машин, жолооч солих, даалгавар нийтлэх. [Шалгах зүйлс, түгээмэл асуудал](troubleshooting/checks-and-troubleshooting.md).
 
 ### Execution
 

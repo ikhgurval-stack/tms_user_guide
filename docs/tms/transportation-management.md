@@ -1,122 +1,107 @@
-# Transportation Management — Тээврийн удирдлага
+# Тээвэрлэлтийн удирдлага (Transportation Management)
 
-[TMS-ийн тойм](index.md)
+**Зорилго:** Хүргэлтийн ажлыг захиалга бүртгэхээс эхлээд жолоочид даалгавар өгөх хүртэл алхам алхмаар тайлбарлана. Системийг анх удаа ашиглаж байгаа бол эхлээд энэ хуудсыг уншина.
 
-## Энэ хэсэг юу хийдэг вэ?
+**Цэс:** TMS → Transportation Management
 
-Харилцагчийн барааг хаанаас авч, хаана хүргэхийг захиалгаар бүртгэнэ. Захиалгуудыг төлөвлөж, маршрут, машин, жолоочтой холбоно. Дараа нь хүргэлтийн даалгаврыг нийтэлж, жолоочийн гүйцэтгэл болон хүлээн авагчийн үнэлгээг шалгана.
+> **Зургийг хэрхэн унших вэ:** Улаан хүрээ нь дарах товч эсвэл бөглөх талбарыг заана. Шошгон дээрх дугаар нь зургийн доорх хүснэгтийн дугаартай таарна.
 
-**Цэсний зам:** TMS → Transportation Management → тохирох дэд цэс.
+## Цэс нээх
 
-## Transportation Management ашиглахын өмнө
+![Тээвэрлэлтийн удирдлагын цэс](../assets/screenshots/transportation-management/navigation-01-menu.png)
 
-Дараах үндсэн мэдээллийг **ерөнхийдөө урьдчилан бэлтгэсэн байх шаардлагатай**. Энэ нь бүх талбарыг систем ижил нөхцөлөөр заавал шаардана гэсэн дүрэм биш.
+| № | Товч, цэс | Үүрэг | Цаад логик |
+|---|---|---|---|
+| 1 | **TMS** товч | Тээврийн модуль руу шилжүүлнэ. | Хажууд нь **RPT** (тайлан), **SYS** (системийн тохиргоо) товч байна. |
+| 2 | **Transportation Management** цэс | Дарахад 9 дэлгэцийн цэс нээгдэнэ. | — |
+| 3 | Дэлгэцийн цэс | Ажиллах дэлгэцээ сонгоно. | Цэсүүд ажлын дарааллаар байрласан: захиалга → төлөвлөлт → даалгавар → үнэлгээ. |
 
-| Мэдээлэл | Юунд ашиглах вэ? | Бэлтгэх заавар |
+Гарын авлагын бусад хэсгийг [Гарын авлагын чиглүүлэг](../getting-started/navigation.md) хуудаснаас харна.
+
+## Эхлэхээс өмнө
+
+Дараах үндсэн мэдээлэл системд бүртгэлтэй байх ёстой.
+
+| Мэдээлэл | Юунд хэрэглэх | Бүртгэх хуудас |
 |---|---|---|
-| Client | Захиалга аль харилцагчийнх болохыг сонгоно. | [Client Management](customer-information/client-management.md) |
-| Loading Point | Барааг ачих газрыг сонгоно. | [Client Loading Point](customer-information/client-loading-point.md) |
-| Delivery Point | Бараа хүргэх газрыг сонгоно. | [Client Delivery Point](customer-information/client-delivery-point.md) |
-| Carrier | Тээвэр гүйцэтгэх байгууллага. | [Carrier](carrier-information/carrier.md) |
-| Vehicle Type | Машины төрөл, даац, багтаамж. | [Vehicle Type Management](vehicle-type-management.md) |
-| Vehicle | Улсын дугаартай бодит машин. | [Vehicle Management](carrier-information/vehicle-management.md) |
-| Driver / Employee | Тээвэр гүйцэтгэх жолооч, түүний аппын хэрэглэгч. | [Employee Management](carrier-information/employee-management.md) |
+| Захиалагч | Захиалга аль захиалагчийнх болохыг заана. | [Client Management](customer-information/client-management.md) |
+| Ачих цэг | Бараа ачих агуулахыг заана. | [Client Loading Point](customer-information/client-loading-point.md) |
+| Хүргэх цэг | Бараа хүлээн авах салбар эсвэл хаягийг заана. | [Client Delivery Point](customer-information/client-delivery-point.md) |
+| Тээвэрлэгч | Тээвэр гүйцэтгэх байгууллагыг заана. | [Carrier](carrier-information/carrier.md) |
+| Машины төрөл | Машины даац, эзлэхүүн, ширхгийн багтаамжийг заана. | [Vehicle Type Management](vehicle-type-management.md) |
+| Машин | Улсын дугаартай бодит машиныг заана. | [Vehicle Management](carrier-information/vehicle-management.md) |
+| Жолооч | Тээвэр гүйцэтгэх ажилтан. Жолоочийн аппын хэрэглэгчтэй холбож бүртгэнэ. | [Employee Management](carrier-information/employee-management.md#mini-app) |
 
-Маршрутаар төлөвлөх бол [Fixed Route](customer-information/fixed-route.md), бүсээр шүүх бол [Region Division](customer-information/region-division.md)-ийн бүртгэлээ шалгана. Дэлгүүрийн хүлээн авалт, үнэлгээнд [Store хэрэглэгчийн холбоо](customer-information/client-delivery-point.md#store-user) хэрэгтэй.
+- Маршрутаар төлөвлөх бол [Fixed Route](customer-information/fixed-route.md) дэлгэцийн бүртгэлийг шалгана.
+- Бүсээр шүүх бол [Region Division](customer-information/region-division.md) дэлгэцийн бүртгэлийг шалгана.
+- Дэлгүүр хүргэлтийг хүлээн авч, үнэлгээ өгөхийн тулд хүргэх цэг дэлгүүрийн хэрэглэгчтэй холбогдсон байна. Дэлгэрэнгүйг [дэлгүүрийн хэрэглэгч үүсгэх тохиргоо](customer-information/client-delivery-point.md#store-user) хэсгээс харна.
 
-## Захиалга, төлөвлөгөө, даалгаврын ялгаа
+## Нэр томьёо { #terms }
 
-| Ойлголт | Энгийн тайлбар |
+Энэ хэсгийн бүх хуудас дараах нэрийг хэрэглэнэ.
+
+| Дэлгэц дээрх нэр | Монгол нэр | Утга |
+|---|---|---|
+| Client | Захиалагч | Тээвэр захиалж буй нэгж |
+| Loading point | Ачих цэг | Бараа ачих агуулах |
+| Delivery point | Хүргэх цэг | Бараа хүлээн авах салбар эсвэл хаяг |
+| Pickup point | Авах цэг | Сав, буцаалтын бараа авах салбар |
+| Carrier | Тээвэрлэгч | Тээвэр гүйцэтгэх байгууллага: өөрийн парк эсвэл гэрээт компани |
+| Vehicle type | Машины төрөл | Даац (кг), эзлэхүүн (м³), ширхгийн багтаамжаар тодорхойлогдоно |
+| Transport Order | Тээврийн захиалга | Нэг хүргэх цэг рүү бараа хүргэх хүсэлт |
+| Pickup Order | Авах захиалга | Салбараас сав, буцаалтын бараа агуулах руу авчрах хүсэлт |
+| Fixed Route | Тогтмол маршрут | Хүргэх цэгүүдийг урьдчилан бүлэглэсэн, тогтмол ашиглах маршрут |
+| Transport Plan | Тээврийн төлөвлөгөө | Захиалгыг маршрут, машинд хуваарилсан үр дүн |
+| Route | Маршрут | Нэг машины очих цэгүүд ба тэдгээрийн дараалал |
+| Delivery Task | Хүргэлтийн даалгавар | Нэг маршрутын хувьд жолоочид өгөх ажил |
+| Pickup Task | Авах даалгавар | Авах захиалгуудыг машин, жолоочид оноосон ажил |
+| Load rate | Ачааллын хувь | Ачааг машины багтаамжид хуваасан хувь |
+| Publish | Нийтлэх | Төлөвлөгөөг баталж, даалгавар болгох |
+| Transportation Evaluation | Тээвэрлэлтийн үнэлгээ | Дэлгүүрээс хүргэлтэд өгсөн үнэлгээ |
+
+Тээврийн захиалга ба авах захиалга нь тусдаа бүртгэл. Тээврийн захиалгаар агуулахаас салбар руу бараа хүргэнэ. Авах захиалгаар салбараас агуулах руу сав, буцаалтын бараа авчирна.
+
+## Хийх ажил ба дэлгэц
+
+| Хийх ажил | Дэлгэц |
 |---|---|
-| [Transport Order](../transportation-order/overview.md) | Харилцагчийн барааг ачилтын цэгээс хүргэлтийн цэг рүү тээвэрлэх захиалга. |
-| Scheduling | Захиалгуудыг тээвэрлэхээр төлөвлөх ажиллагаа. |
-| [Transport Plan](../planning/overview.md) | Төлөвлөлтийн үр дүн; дотроо маршрут, хүргэлтийн цэгүүдтэй. |
-| [Delivery Task](../dispatch/publish.md) | Төлөвлөгөөний маршрутыг бодитоор гүйцэтгэх хүргэлтийн даалгавар. |
-| [Pickup Order](transportation-management/pickup-order.md) | Тодорхой Pickup Point-оос бараа, сав татан авах захиалга. |
-| [Pickup Task](transportation-management/pickup-task.md) | Pickup Order-уудыг татан авах бодит ажиллагаатай холбосон даалгавар. |
+| Салбараас сав, буцаалтын бараа авчрах | [Pickup Order](transportation-management/pickup-order.md), дараа нь [Pickup Task](transportation-management/pickup-task.md) |
+| Хүргэх захиалгаа оруулах, шалгах | [Transport Order](../transportation-order/overview.md) |
+| Төлөвлөх аргаа сонгох | [Аль төлөвлөлтийг сонгох вэ](../planning/choose-scheduling.md) |
+| Захиалгыг машинд хуваарилах | [Quick](../planning/quick-scheduling.md), [Route](../planning/route-scheduling.md) эсвэл [Smart](../planning/smart-plan.md) Scheduling |
+| Машин, жолоочийг оноож, төлөвлөгөөг нийтлэх | [Transport Plan](../planning/overview.md) |
+| Даалгаврыг шалгах, машин, жолоочийг солих, нийтлэх | [Delivery Task](../dispatch/publish.md) |
+| Хүргэлтийн үнэлгээ харах | [Transportation Evaluation](transportation-management/transportation-evaluation.md) |
+| Асуудал гарсан үед | [Шалгах зүйлс, түгээмэл асуудал](../troubleshooting/checks-and-troubleshooting.md) |
 
-**Transport Order ба Pickup Order нь тусдаа захиалга.** B2C тестэд Transport Order-оор бараа хүргэсэн; Pickup Order-оор нэг савыг хүргэлтийн цэгээс агуулах руу буцаан татсан. Сав буцаахыг бүх бараа буцаалтын дүрэм гэж ойлгохгүй.
+## Өдөр тутмын ажлын дараалал { #daily-workflow }
 
-## Үндсэн холбоо
+1. **Transport Order** дэлгэцэд маргаашийн захиалга бүрэн орсон эсэхийг шалгана.
+2. Төлөвлөх аргаа сонгоно: **Quick**, **Route** эсвэл **Smart**.
+3. Сонгосон дэлгэцэд захиалгыг машинд хуваарилаад хадгална. Тээврийн төлөвлөгөө үүснэ.
+4. **Transport Plan** дэлгэцэд машин, жолооч, ачааллын хувь, очих цагийг шалгана.
+5. Төлөвлөгөөг **Publish** товчоор нийтэлнэ. Хүргэлтийн даалгавар үүснэ.
+6. **Delivery Task** дэлгэцэд даалгаврыг шалгана. Шаардлагатай бол машин, жолоочийг солино.
+7. Даалгаврыг сонгоод **Publish task** товчийг дарна. Даалгаврын төлөв **Shipped (Scheduled)** болно.
+8. Жолооч даалгаврыг гар утасны аппаар гүйцэтгэнэ. Дэлгэрэнгүйг [Жолоочийн апп](../mini-app/driver-app.md) хуудаснаас харна.
+9. Хүргэлт дууссаны дараа дэлгүүр үнэлгээ өгнө. Үнэлгээг **Transportation Evaluation** дэлгэцээс харна.
 
-[Customer Information](customer-information.md)
-→ [Transport Order](../transportation-order/overview.md)
-→ Scheduling
-→ [Transport Plan](../planning/overview.md)
-→ [Delivery Task](../dispatch/publish.md)
-→ [Driver Mini App](../execution/index.md)
-→ Delivery Completed
-→ [Store / Receiver](../execution/store-app.md)
-→ [Transportation Evaluation](transportation-management/transportation-evaluation.md).
+<!-- ШАЛГАХ: Publish task хийгээгүй (Initial төлөвтэй) даалгавар жолоочийн апп дээр харагдах эсэхийг туршаагүй. -->
 
-Татан авах ажиллагаа байгаа үед тусдаа холбоо үүснэ:
+## Захиалгын төлөв { #order-status }
 
-[Pickup Order](transportation-management/pickup-order.md) → [Pickup Task](transportation-management/pickup-task.md).
-
-## Scheduling-ийн аргуудыг ялгах {#scheduling}
-
-| Арга | Зориулалт | Одоогийн нотолгоо |
+| Төлөв | Утга | Жагсаалтаас засах, цуцлах |
 |---|---|---|
-| [Quick Scheduling](../planning/quick-scheduling.md) | Захиалгыг хурдан, гараар маршрут болгон бэлтгэх урсгал. | Захиалга сонгох ба төлөвлөх дэлгэц нээгдсэн. Planned Route = 0, Save идэвхгүй. |
-| [Route Scheduling](../planning/route-scheduling.md) | Маршрут, тогтмол маршрутад тулгуурлан нөөцөө төлөвлөх урсгал. | Маршрутын мэдээлэл, машин/жолооч, Start planning баталгаажуулалт харагдсан. |
-| [Smart Scheduling](../planning/smart-plan.md) | Систем захиалга, багтаамжийн мэдээллээр төлөвлөгөө боловсруулах урсгал. | Order selection, Capacity selection дэлгэц болон Smart Scheduling төрлийн бүртгэлтэй төлөвлөгөө байна. Эдгээрийг нэг оролдлого гэж батлаагүй. |
+| **Initial** | Төлөвлөөгүй шинэ захиалга | Болно |
+| **Planning** | Тээврийн төлөвлөгөөнд орсон, төлөвлөгөөг нийтлээгүй | Болохгүй |
+| **Planned** | Төлөвлөгөөг нийтэлж, даалгавар үүссэн | Болохгүй |
 
-Арга тус бүрийн зааврыг өөрийнх нь зурагтай уншина. Маршрут, машин, жолооч сонгох автомат тооцооллын дүрэм одоогийн тестээр баталгаажаагүй.
+Нийтлээгүй төлөвлөгөөний захиалгыг дахин төлөвлөх бол **Transport Plan** дэлгэцийн **Re-plan** товчийг ашиглана.
 
-## B2C хүргэлтийн баталгаажсан үндсэн урсгал
+Төлөвлөгөө, даалгаврын төлөвийг [Төлөвийн лавлах](../reference/status-reference.md) хуудаснаас харна.
 
-Доорх нь шинэ Web зургууд болон өмнөх [TC-B2C-E2E-001](../testing/tc-b2c-e2e-001.md)-ийн нотолгоог үе шатаар холбосон зураглал. Бүх зургийг нэг захиалгын нэг удаагийн гүйцэтгэл гэж үзэхгүй.
+## Ерөнхий дүрэм
 
-```text
-Transport Order → Scheduling → Transport Plan → Delivery Task
-                                                     │
-                                              Initial → Publish
-                                                     ↓
-                                            Shipped (Scheduled)
-                                                     ↓
-                                              Driver Mini App
-                                                     ↓
-                                           Ачилт (Loading) → Delivery
-                                                     ↓
-                                                 Completed
-                                                     ↓
-                                           Store: Received шалгах
-                                                     ↓
-                                          Transportation Evaluation
-```
-
-1. [Transport Order үүсгэх](../transportation-order/create-order.md) маягтыг бөглөж, жагсаалт ба дэлгэрэнгүй мэдээллийг шалгана.
-2. Тохирох Scheduling цэсээр захиалга, тээврийн нөөцөө бэлтгэнэ.
-3. [Transport Plan](../planning/overview.md)-ийн маршрут, машин, жолоочийг шалгана. Төлөвлөгөө нийтлэх ба даалгавар нийтлэх нь өөр дэлгэцийн үйлдлүүд.
-4. [Delivery Task](../dispatch/publish.md)-ийг дугаар, төлөвлөгөө, маршрутаар нь тулгаж, **Publish task** хийнэ. Шинэ Web тестэд төлөв **Initial → Shipped (Scheduled)** болсон.
-5. [Driver Mini App](../execution/index.md)-д ачилт, хүргэлтээ гүйцэтгэнэ. Өмнөх B2C тестэд даалгавар **Completed** болсон.
-6. [Store App](../execution/store-app.md)-д **Received** мэдээллийг шалгаж, үнэлгээг **Submit** хийнэ.
-7. [Transportation Evaluation](transportation-management/transportation-evaluation.md)-д даалгавар болон хүргэлтийн цэгээр үнэлгээг шалгана.
-
-Өмнөх B2C тестэд хүргэлтийн үеэр савны Pickup Registration хийсэн. Үндсэн хүргэлт дууссаны дараа тусдаа Pickup Task-ийг гүйцэтгэсэн. Энэ нь Web дээр **New Pickup Task → Save → Publish** урсгалыг туршсан гэсэн үг биш.
-
-## Төлөвүүдийг ойлгох
-
-| Status | Аль бүртгэлд? | Энгийн тайлбар |
-|---|---|---|
-| Initial | Delivery Task | Даалгавар үүссэн, нийтлэгдээгүй. |
-| Initial | Pickup Order | Жагсаалтад харагдсан эхний төлөв; цаашдын шилжилтийн зураг байхгүй. |
-| Pending release | Transport Plan | Үүссэн боловч нийтлэгдээгүй төлөвлөгөө. |
-| Published | Transport Plan | Нийтлэгдсэн төлөвлөгөө. |
-| Shipped (Scheduled) | Delivery Task | Тестэд Publish task хийсний дараа харагдсан төлөв. Машин бодитоор хөдөлснийг дангаар батлахгүй. |
-| In Transit | Transport Order | Тээвэрлэлт явагдаж буй захиалгын төлөв. |
-| Completed | Delivery Task / Pickup Task / Pickup Order | Тухайн ажил дууссан. |
-| Cancelled | Delivery Task | Цуцлагдсан даалгавар. Цуцалсан нөхцөлийг зураг дангаар батлахгүй. |
-
-Дэлгэрэнгүйг [төлөвийн лавлахаас](../reference/status-reference.md) харна. Нэг төрлийн бүртгэлийн төлөвийг нөгөөгийнхтэй адилтгахгүй.
-
-## Одоогоор бүрэн баталгаажаагүй хэсгүүд
-
-- Quick Scheduling-ээр маршрут амжилттай үүсгэж, Save хийсний дараах үр дүн.
-- Pickup Task-д Pickup Order сонгосны дараах Save болон Publish-ийн үр дүн.
-- Захиалгын шинэ маягтыг хадгалсны дараах баталгаажуулалт, импортын загвар, batch үйлдлүүд.
-- Зарим cancel, adjust, direct complete, re-plan болон auto-match үйлдлийн нөхцөл, үр дүн.
-- Төлөвлөлтийн алгоритм, автомат эрэмбэ, маршрут, машин, жолооч сонгох тооцоолол.
-- Газрын зургийг бодит GPS гүйцэтгэлтэй холбох дүрэм.
-
-Эдгээр нь **одоогийн тестээр баталгаажаагүй** зүйлс. Дэлгэцийн зураг, тестийн хязгаарыг тухайн зааварт тэмдэглэсэн.
+- Жагсаалтууд анхдагчаар сүүлийн 3 хоногийн мэдээллийг харуулна. Хуучин мэдээлэл харагдахгүй бол огнооны шүүлтийг өргөтгөөд **Search Now** товчийг дарна.
+- Төлөвлөлтийн гурван дэлгэц **Required delivery date** талбарыг өнөөдрөөр шүүдэг. Маргаашийн хүргэлтийг төлөвлөхдөө огноог өөрчилнө.
+- Систем машины даац хэтэрсэн, хүргэх цагаас хоцорсон, жолоочгүй төлөвлөгөөг хаадаггүй. Эдгээрийг диспетчер өөрөө шалгана. Дэлгэрэнгүйг [Шалгах зүйлс, түгээмэл асуудал](../troubleshooting/checks-and-troubleshooting.md) хуудаснаас харна.

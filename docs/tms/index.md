@@ -28,9 +28,9 @@
 
     Client Management, Client Loading Point, Client Delivery Point болон бусад модуль.
 
--   **[Тээврийн удирдлага (Transportation Management)](transportation-management.md)**
+-   **[Тээвэрлэлтийн удирдлага (Transportation Management)](transportation-management.md)**
 
-    Pickup Order, Transport Order, Quick Scheduling болон бусад модуль.
+    Захиалга, төлөвлөлт, хүргэлтийн даалгавар, үнэлгээ: диспетчерийн өдөр тутмын ажил.
 
 -   **[Зардлын удирдлага (Cost Management)](cost-management.md)**
 
