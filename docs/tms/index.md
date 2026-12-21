@@ -24,9 +24,9 @@
 
     Carrier, Parking Area, Vehicle Management болон бусад модуль.
 
--   **[Харилцагчийн мэдээлэл (Customer Information)](customer-information.md)**
+-   **[Захиалагчийн мэдээлэл (Customer Information)](customer-information.md)**
 
-    Client Management, Client Loading Point, Client Delivery Point болон бусад модуль.
+    Захиалагч, ачих цэг, хүргэх цэг, тогтмол маршрут, бүс: тээвэрлэлтийн үндсэн мэдээлэл.
 
 -   **[Тээвэрлэлтийн удирдлага (Transportation Management)](transportation-management.md)**
 

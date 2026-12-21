@@ -34,7 +34,7 @@
 
 - Маршрутаар төлөвлөх бол [Fixed Route](customer-information/fixed-route.md) дэлгэцийн бүртгэлийг шалгана.
 - Бүсээр шүүх бол [Region Division](customer-information/region-division.md) дэлгэцийн бүртгэлийг шалгана.
-- Дэлгүүр хүргэлтийг хүлээн авч, үнэлгээ өгөхийн тулд хүргэх цэг дэлгүүрийн хэрэглэгчтэй холбогдсон байна. Дэлгэрэнгүйг [дэлгүүрийн хэрэглэгч үүсгэх тохиргоо](customer-information/client-delivery-point.md#store-user) хэсгээс харна.
+- Дэлгүүр хүргэлтийг хүлээн авч, үнэлгээ өгөхийн тулд хүргэх цэг дэлгүүрийн хэрэглэгчтэй холбогдсон байна. Дэлгэрэнгүйг [Дэлгүүрийн хэрэглэгч үүсгэх](customer-information/store-users-and-road-network.md#store-users) хэсгээс харна.
 
 ## Нэр томьёо { #terms }
 

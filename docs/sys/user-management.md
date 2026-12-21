@@ -69,7 +69,7 @@ TC-B2C-E2E-001-ийн Driver, Store хэрэглэгчдийн жишээг SYS-
 2. **Add Role** — Belonging Organization Role хэсгийн role нэмэх үйлдэл. Доорх хүснэгтэд Work Organization, Work Organization User Role баганууд байна.
 3. **Save** — оруулсан мэдээллийг хадгалах товч. Хадгалсны дараах дэлгэц энэ зурагт ороогүй.
 
-Store хэрэглэгчийг хүргэлтийн цэгт автоматаар эсвэл тусгай функцээр үүсгэдэг гэсэн өмнөх тэмдэглэл бий. TC-B2C-E2E-001-д аль аргыг ашигласныг тодорхойлоогүй тул SYS-ээс заавал гараар үүсгэнэ гэж заагаагүй. [Үндсэн өгөгдлийн тайлбар](../getting-started/overview.md).
+Дэлгүүрийн хэрэглэгчийг **Client Delivery Point** дэлгэцийн **Batch set store users** товчоор хүргэх цэг бүрт үүсгэнэ. Дэлгэрэнгүйг [Дэлгүүрийн хэрэглэгч, замын сүлжээ](../tms/customer-information/store-users-and-road-network.md#store-users) хуудаснаас харна.
 
 ## Талбарын тайлбар
 

@@ -16,8 +16,11 @@
 | Smart Scheduling | Ухаалаг төлөвлөлт |
 | Transport Plan | Тээврийн төлөвлөгөө |
 | Delivery Task | Хүргэлтийн даалгавар |
+| Client | Захиалагч |
 | Loading point | Ачих цэг |
 | Delivery point | Хүргэх цэг |
+| Fixed Route | Тогтмол маршрут |
+| Region | Бүс |
 | Carrier | Тээвэрлэгч |
 | Pickup Registration | Савны бүртгэл |
 | Pickup Order | Авах захиалга |
@@ -26,4 +29,4 @@
 | Carrier Freight Agreement | Тээвэрлэгчийн тээврийн хөлсний гэрээ |
 | Carrier Expense Bill | Тээвэрлэгчийн зардлын баримт |
 
-Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна.
+Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна. Захиалагчийн мэдээллийн нэр томьёог [Захиалагчийн мэдээлэл](../tms/customer-information.md#terms) хуудаснаас харна.

@@ -8,7 +8,7 @@
 - Store App → **Transport Evaluation**
 - Web TMS → Transportation Management → Transportation Evaluation
 
-**Эхлэхээс өмнө:** Хүргэх цэг дэлгүүрийн хэрэглэгчтэй холбогдсон байна. Дэлгэрэнгүйг [дэлгүүрийн хэрэглэгч үүсгэх тохиргоо](../tms/customer-information/client-delivery-point.md#store-user) хэсгээс харна. Жолооч [хүргэлтээ дуусгасан](index.md#delivery) байна.
+**Эхлэхээс өмнө:** Хүргэх цэг дэлгүүрийн хэрэглэгчтэй холбогдсон байна. Дэлгэрэнгүйг [Дэлгүүрийн хэрэглэгч үүсгэх](../tms/customer-information/store-users-and-road-network.md#store-users) хэсгээс харна. Жолооч [хүргэлтээ дуусгасан](index.md#delivery) байна.
 
 ## 1. Хүлээн авалтыг шалгах { #receipt }
 
@@ -56,4 +56,4 @@
 ## Анхаарах зүйл
 
 - Зураг дахь оноо нь жишээ. Үнэлгээг бодит хүргэлтээр нь өгнө.
-- Дэлгүүрийн хэрэглэгч бэлтгэх талаар [Үндсэн өгөгдөл бэлтгэх](../getting-started/overview.md) хуудаснаас харна.
+- Дэлгүүрийн хэрэглэгч бэлтгэх талаар [Дэлгүүрийн хэрэглэгч, замын сүлжээ](../tms/customer-information/store-users-and-road-network.md#store-users) хуудаснаас харна.

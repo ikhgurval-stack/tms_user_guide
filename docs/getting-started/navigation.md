@@ -12,7 +12,7 @@
 
 ## Ажлын дараалал
 
-1. [Үндсэн өгөгдөл бэлтгэх](overview.md).
+1. [Үндсэн өгөгдөл бэлтгэх](overview.md): [захиалагч, ачих цэг, хүргэх цэг](../tms/customer-information.md), тээвэрлэгч, машин, жолооч.
 2. [Тээврийн захиалгыг шалгах](../transportation-order/overview.md).
 3. [Төлөвлөх аргаа сонгож](../planning/choose-scheduling.md), захиалгыг машинд хуваарилах.
 4. [Тээврийн төлөвлөгөөнд](../planning/overview.md) машин, жолооч оноож нийтлэх.
@@ -30,6 +30,7 @@
 | Driver App | Current | Нийтэлсэн даалгаврыг харах |
 | Driver App | Task List → Completed | Дууссан даалгавруудыг харах |
 | Store App | Receipt List → Received | Хүлээн авсан хүргэлтийн мэдээллийг харах |
+| Web TMS | TMS → Customer Information | Захиалагч, ачих цэг, хүргэх цэг, тогтмол маршрут, бүсийн 5 дэлгэц. [Ерөнхий ойлголт](../tms/customer-information.md) |
 | Web TMS | TMS → Transportation Management | Захиалга, төлөвлөлт, даалгавар, үнэлгээний 9 дэлгэц. [Ерөнхий ойлголт](../tms/transportation-management.md) |
 | Web TMS | Transportation Management → Transportation Evaluation | Дэлгүүрийн аппаас илгээсэн үнэлгээг шалгах |
 

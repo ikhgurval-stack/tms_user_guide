@@ -6,7 +6,7 @@
 
 | Хэсэг | Заавар |
 |---|---|
-| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх алхмын заавар хараахан бэлэн болоогүй. |
+| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх алхмын заавар хараахан бэлэн болоогүй. Хэрэглэгчийг [Дэлгүүрийн хэрэглэгч үүсгэх](../tms/customer-information/store-users-and-road-network.md#store-users) хэсгийн дагуу үүсгэнэ. |
 | Receipt | [Receipt List → Received шалгах](../execution/store-app.md#receipt) |
 | Return | Бараа буцаах заавар хараахан бэлэн болоогүй. |
 | Store | Дэлгүүрийн мэдээллийн хэсгийн заавар хараахан бэлэн болоогүй. |

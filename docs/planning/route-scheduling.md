@@ -4,7 +4,7 @@
 
 **Цэс:** Transportation Management → Route Scheduling. Дэлгэцийн дээд талын замд **Route Dispatch** гэж харагдана.
 
-**Эхлэхээс өмнө:** [Fixed Route](../tms/customer-information/fixed-route.md) дэлгэцэд маршрутын схем, маршрут, маршрутын цэгүүд, үндсэн машин тохируулагдсан байх ёстой. Тогтмол маршрутад ороогүй цэгийн захиалга энэ дэлгэцэд гарахгүй.
+**Эхлэхээс өмнө:** [Fixed Route](../tms/customer-information/fixed-route.md) дэлгэцэд маршрутын схем, маршрут, маршрутын цэгүүд, үндсэн машин тохируулагдсан байх ёстой. Тохируулах аргыг [Маршрут, цэгийг тохируулах](../tms/customer-information/fixed-route-details.md) хуудаснаас харна. Тогтмол маршрутад ороогүй цэгийн захиалга энэ дэлгэцэд гарахгүй.
 
 **Алхам:** 1. **Order selection** (захиалга сонгох) → 2. **Abnormal Handling** (хэвийн бус захиалга) → 3. **Capacity selection** (машин сонгох) → 4. **Start planning** (төлөвлөх).
 
