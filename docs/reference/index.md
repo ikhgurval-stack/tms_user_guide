@@ -22,6 +22,9 @@
 | Fixed Route | Тогтмол маршрут |
 | Region | Бүс |
 | Carrier | Тээвэрлэгч |
+| Vehicle type | Машины төрөл |
+| Vehicle | Машин |
+| Employee, Staff | Ажилтан |
 | Pickup Registration | Савны бүртгэл |
 | Pickup Order | Авах захиалга |
 | Pickup Task | Авах даалгавар |
@@ -29,4 +32,4 @@
 | Carrier Freight Agreement | Тээвэрлэгчийн тээврийн хөлсний гэрээ |
 | Carrier Expense Bill | Тээвэрлэгчийн зардлын баримт |
 
-Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна. Захиалагчийн мэдээллийн нэр томьёог [Захиалагчийн мэдээлэл](../tms/customer-information.md#terms) хуудаснаас харна.
+Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна. Захиалагчийн мэдээллийн нэр томьёог [Захиалагчийн мэдээлэл](../tms/customer-information.md#terms) хуудаснаас харна. Тээвэрлэгчийн мэдээллийн нэр томьёог [Тээвэрлэгчийн мэдээлэл](../tms/carrier-information.md#terms) хуудаснаас харна.

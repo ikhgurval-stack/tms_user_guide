@@ -163,6 +163,7 @@ Role идэвхгүй болгох, устгах, user-ээс role салгах�
 - Driver болон Store-ийн ялгааг энд зөвхөн тестэд гүйцэтгэсэн ажлаар тайлбарласан.
 - Жолоочид хүргэлтийн даалгавар оноох нь SYS хэрэглэгчид role оноохтой ижил үйлдэл биш.
 - Дэлгүүрийн хэрэглэгчийг **Client Delivery Point** дэлгэцийн **Batch set store users** товчоор үүсгэнэ. Энэ цонхны **Role** талбарт **store** утгыг сонгоно. [Дэлгүүрийн хэрэглэгч үүсгэх](../tms/customer-information/store-users-and-road-network.md#store-users) хэсгээс харна.
+- Жолоочийн хэрэглэгчийг **Employee Management** дэлгэцийн **Associate User** товчоор үүсгэнэ. Энэ цонхны **Role** талбарт **driver** утгыг сонгоно. [Аппын эрх үүсгэх](../tms/carrier-information/employee-management.md#associate-user) хэсгээс харна.
 - [Тестийн оролцогчдын лавлах](../reference/user-roles.md)-ыг системийн эрхийн матриц гэж үзэхгүй.
 - Нэмж авах зураг: Save-ийн үр дүн, Set User / Set Permission засварын цонх, төлөв өөрчлөх болон устгах баталгаажуулалт.
 

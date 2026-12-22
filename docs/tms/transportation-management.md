@@ -30,7 +30,7 @@
 | Тээвэрлэгч | Тээвэр гүйцэтгэх байгууллагыг заана. | [Carrier](carrier-information/carrier.md) |
 | Машины төрөл | Машины даац, эзлэхүүн, ширхгийн багтаамжийг заана. | [Vehicle Type Management](vehicle-type-management.md) |
 | Машин | Улсын дугаартай бодит машиныг заана. | [Vehicle Management](carrier-information/vehicle-management.md) |
-| Жолооч | Тээвэр гүйцэтгэх ажилтан. Жолоочийн аппын хэрэглэгчтэй холбож бүртгэнэ. | [Employee Management](carrier-information/employee-management.md#mini-app) |
+| Жолооч | Тээвэр гүйцэтгэх ажилтан. Жолоочийн аппын хэрэглэгчтэй холбож бүртгэнэ. | [Employee Management](carrier-information/employee-management.md#associate-user) |
 
 - Маршрутаар төлөвлөх бол [Fixed Route](customer-information/fixed-route.md) дэлгэцийн бүртгэлийг шалгана.
 - Бүсээр шүүх бол [Region Division](customer-information/region-division.md) дэлгэцийн бүртгэлийг шалгана.

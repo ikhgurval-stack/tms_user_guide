@@ -43,17 +43,16 @@ Transportation Management System (TMS)-ийн эцсийн хэрэглэгчи�
 1. [SYS → Business Organization](sys/business-organization.md).
 2. [User Management](sys/user-management.md) → [Role Management](sys/role-management.md).
 3. [TMS Master Data — үндсэн өгөгдөл бэлтгэх](getting-started/overview.md).
-4. [Carrier](tms/carrier-information.md).
+4. [Client → Loading Point → Delivery Point → Fixed Route → Region](tms/customer-information.md).
 5. [Vehicle Type](tms/vehicle-type-management.md).
-6. [Vehicle → Employee/Driver](tms/carrier-information.md).
-7. [Client → Loading Point → Delivery Point → Fixed Route → Region](tms/customer-information.md).
-8. [Transport Order](transportation-order/overview.md).
+6. [Carrier → Parking Area → Employee → Vehicle](tms/carrier-information.md#setup-order).
+7. [Transport Order](transportation-order/overview.md).
 
 Өгөгдөл бэлэн бол [B2C урсгалыг бүтнээр нь дагах](tutorials/order-to-delivery.md) зааврыг ашиглана.
 
 ## Documentation Status
 
-Энэхүү гарын авлага нь UAT болон тестийн явцад боловсруулагдаж байна. B2C урсгалын тайлбарыг хэрэглэгчийн өгсөн **TC-B2C-E2E-001** тестийн үр дүнгээр шинэчилсэн. Дутуу нотолгоо болон эх сурвалжийн зөрүүг [тестийн бүртгэлд](testing/tc-b2c-e2e-001.md) тэмдэглэсэн. [Тээвэрлэлтийн удирдлага](tms/transportation-management.md) хэсгийг 2026-12-17-нд шалгасан дэлгэцийн шинэ зургаар шинэчилсэн. [Захиалагчийн мэдээлэл](tms/customer-information.md) хэсгийг 2026-12-18-нд шалгасан дэлгэцийн шинэ зургаар шинэчилсэн.
+Энэхүү гарын авлага нь UAT болон тестийн явцад боловсруулагдаж байна. B2C урсгалын тайлбарыг хэрэглэгчийн өгсөн **TC-B2C-E2E-001** тестийн үр дүнгээр шинэчилсэн. Дутуу нотолгоо болон эх сурвалжийн зөрүүг [тестийн бүртгэлд](testing/tc-b2c-e2e-001.md) тэмдэглэсэн. [Тээвэрлэлтийн удирдлага](tms/transportation-management.md) хэсгийг 2026-12-17-нд шалгасан дэлгэцийн шинэ зургаар шинэчилсэн. [Захиалагчийн мэдээлэл](tms/customer-information.md) хэсгийг 2026-12-18-нд шалгасан дэлгэцийн шинэ зургаар шинэчилсэн. [Тээвэрлэгчийн мэдээлэл](tms/carrier-information.md) хэсгийг 2026-12-21-нд шалгасан дэлгэцийн шинэ зургаар шинэчилсэн.
 
 ## Эндээс юу олох боломжтой вэ?
 

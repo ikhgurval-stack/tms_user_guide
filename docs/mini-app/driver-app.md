@@ -6,7 +6,7 @@
 
 | Хэсэг | Заавар |
 |---|---|
-| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх алхмын заавар хараахан бэлэн болоогүй. |
+| Login | [Нэвтрэх мэдээлэл](../getting-started/login.md). Нэвтрэх алхмын заавар хараахан бэлэн болоогүй. Хэрэглэгчийг [Аппын эрх үүсгэх (Associate User)](../tms/carrier-information/employee-management.md#associate-user) хэсгийн дагуу үүсгэнэ. |
 | Current Task | [Нийтэлсэн даалгаврыг Current хэсгээс нээх](../execution/index.md#loading) |
 | Loading | [Ачих цэгт ирэх, ачилт баталгаажуулах](../execution/index.md#loading) |
 | Delivery | [Хүргэлтийг дуусгах](../execution/index.md#delivery) |

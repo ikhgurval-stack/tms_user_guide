@@ -71,6 +71,8 @@ TC-B2C-E2E-001-ийн Driver, Store хэрэглэгчдийн жишээг SYS-
 
 Дэлгүүрийн хэрэглэгчийг **Client Delivery Point** дэлгэцийн **Batch set store users** товчоор хүргэх цэг бүрт үүсгэнэ. Дэлгэрэнгүйг [Дэлгүүрийн хэрэглэгч, замын сүлжээ](../tms/customer-information/store-users-and-road-network.md#store-users) хуудаснаас харна.
 
+Жолоочийн хэрэглэгчийг **Employee Management** дэлгэцийн **Associate User** товчоор ажилтан бүрт үүсгэнэ. Дэлгэрэнгүйг [Аппын эрх үүсгэх](../tms/carrier-information/employee-management.md#associate-user) хэсгээс харна.
+
 ## Талбарын тайлбар
 
 | Талбар | Тайлбар | UI дээр заавал эсэх |

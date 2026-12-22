@@ -20,13 +20,13 @@
 
     Vehicle Type Management.
 
--   **[Тээвэрлэгчийн мэдээлэл (Carrier Information)](carrier-information.md)**
-
-    Carrier, Parking Area, Vehicle Management болон бусад модуль.
-
 -   **[Захиалагчийн мэдээлэл (Customer Information)](customer-information.md)**
 
     Захиалагч, ачих цэг, хүргэх цэг, тогтмол маршрут, бүс: тээвэрлэлтийн үндсэн мэдээлэл.
+
+-   **[Тээвэрлэгчийн мэдээлэл (Carrier Information)](carrier-information.md)**
+
+    Тээвэрлэгч, зогсоол, машин, ажилтан, түлшний карт, жолоочийн ээлж, өдөр тутмын шалгах ажил.
 
 -   **[Тээвэрлэлтийн удирдлага (Transportation Management)](transportation-management.md)**
 
