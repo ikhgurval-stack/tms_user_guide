@@ -36,4 +36,4 @@
 
 <!-- ШАЛГАХ: Redmine-д бүртгэх: Carrier мөрийн "Disabled" товч, "Add regular staff title" гарчиг, "WeekMon" зай, Daily task configuration-ий гарчиг Clock In үед өөрчлөгдөхгүй, Recharge Amount-ийн том бичиг, Add Person цонхны шошго тасарсан ("Emplo yee"), Хятадын үнэмлэхийн ангилал, газрын зураг Бээжин, ажилтан сонгох цонх тээвэрлэгчээр шүүгддэггүй. -->
 
-Тээврийн төлөвлөлт, даалгаврын асуудлыг [Шалгах зүйлс, түгээмэл асуудал](../../troubleshooting/checks-and-troubleshooting.md) хуудаснаас харна. Захиалагч, цэгийн асуудлыг [Захиалагчийн мэдээллийн шалгах зүйлс](../customer-information/customer-information-checks.md) хуудаснаас харна.
+Тээврийн төлөвлөлт, даалгаврын асуудлыг [Шалгах зүйлс, түгээмэл асуудал](../../troubleshooting/checks-and-troubleshooting.md) хуудаснаас харна. Захиалагч, цэгийн асуудлыг [Захиалагчийн мэдээллийн шалгах зүйлс](../customer-information/customer-information-checks.md) хуудаснаас харна. Машины төрлийн даац, зардлын асуудлыг [Машины төрлийн шалгах зүйлс](../vehicle-type-management/vehicle-type-checks.md) хуудаснаас харна.

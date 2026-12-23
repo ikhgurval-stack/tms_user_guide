@@ -31,6 +31,7 @@
 | Driver App | Task List → Completed | Дууссан даалгавруудыг харах |
 | Store App | Receipt List → Received | Хүлээн авсан хүргэлтийн мэдээллийг харах |
 | Web TMS | TMS → Customer Information | Захиалагч, ачих цэг, хүргэх цэг, тогтмол маршрут, бүсийн 5 дэлгэц. [Ерөнхий ойлголт](../tms/customer-information.md) |
+| Web TMS | TMS → Vehicle Type Management | Машины төрлийн даац, эзлэхүүн, зардлыг бүртгэх дэлгэц. [Машины төрөл](../tms/vehicle-type-management.md) |
 | Web TMS | TMS → Carrier Information | Тээвэрлэгч, зогсоол, машин, ажилтан, түлшний карт, ээлж, шалгах ажлын 9 дэлгэц. [Ерөнхий ойлголт](../tms/carrier-information.md) |
 | Web TMS | TMS → Transportation Management | Захиалга, төлөвлөлт, даалгавар, үнэлгээний 9 дэлгэц. [Ерөнхий ойлголт](../tms/transportation-management.md) |
 | Web TMS | Transportation Management → Transportation Evaluation | Дэлгүүрийн аппаас илгээсэн үнэлгээг шалгах |

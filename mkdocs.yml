@@ -35,8 +35,6 @@ nav:
     - GPS ба бодит явсан зай: gps/index.md
   - Message Management:
     - Ерөнхий: tms/message-management.md
-  - Vehicle Type Management:
-    - Ерөнхий: tms/vehicle-type-management.md
   - Customer Information:
     - Ерөнхий ойлголт: tms/customer-information.md
     - Захиалагч (Client Management): tms/customer-information/client-management.md
@@ -47,6 +45,9 @@ nav:
     - Маршрут, цэгийг тохируулах: tms/customer-information/fixed-route-details.md
     - Бүс (Region Division): tms/customer-information/region-division.md
     - Шалгах зүйлс, түгээмэл асуудал: tms/customer-information/customer-information-checks.md
+  - Vehicle Type Management:
+    - Машины төрөл: tms/vehicle-type-management.md
+    - Шалгах зүйлс, түгээмэл асуудал: tms/vehicle-type-management/vehicle-type-checks.md
   - Carrier Information:
     - Ерөнхий ойлголт: tms/carrier-information.md
     - Тээвэрлэгч (Carrier): tms/carrier-information/carrier.md

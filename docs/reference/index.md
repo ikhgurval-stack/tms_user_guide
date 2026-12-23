@@ -23,6 +23,10 @@
 | Region | Бүс |
 | Carrier | Тээвэрлэгч |
 | Vehicle type | Машины төрөл |
+| Load weight | Даац |
+| Load volume | Ачааны эзлэхүүн |
+| Quantity limit | Тоо ширхгийн хязгаар |
+| Load rate | Ачааллын хувь |
 | Vehicle | Машин |
 | Employee, Staff | Ажилтан |
 | Pickup Registration | Савны бүртгэл |
@@ -32,4 +36,4 @@
 | Carrier Freight Agreement | Тээвэрлэгчийн тээврийн хөлсний гэрээ |
 | Carrier Expense Bill | Тээвэрлэгчийн зардлын баримт |
 
-Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна. Захиалагчийн мэдээллийн нэр томьёог [Захиалагчийн мэдээлэл](../tms/customer-information.md#terms) хуудаснаас харна. Тээвэрлэгчийн мэдээллийн нэр томьёог [Тээвэрлэгчийн мэдээлэл](../tms/carrier-information.md#terms) хуудаснаас харна.
+Тээвэрлэлтийн удирдлагын бүх нэр томьёог [Ерөнхий ойлголт](../tms/transportation-management.md#terms) хуудаснаас харна. Захиалагчийн мэдээллийн нэр томьёог [Захиалагчийн мэдээлэл](../tms/customer-information.md#terms) хуудаснаас харна. Тээвэрлэгчийн мэдээллийн нэр томьёог [Тээвэрлэгчийн мэдээлэл](../tms/carrier-information.md#terms) хуудаснаас харна. Даац, эзлэхүүн, зардлын нэр томьёог [Машины төрөл](../tms/vehicle-type-management.md#terms) хуудаснаас харна.

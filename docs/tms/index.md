@@ -16,13 +16,13 @@
 
     Mini Program Notification Push Configuration, Abnormal Center.
 
--   **[Тээврийн хэрэгслийн төрөл (Vehicle Type Management)](vehicle-type-management.md)**
-
-    Vehicle Type Management.
-
 -   **[Захиалагчийн мэдээлэл (Customer Information)](customer-information.md)**
 
     Захиалагч, ачих цэг, хүргэх цэг, тогтмол маршрут, бүс: тээвэрлэлтийн үндсэн мэдээлэл.
+
+-   **[Машины төрөл (Vehicle Type Management)](vehicle-type-management.md)**
+
+    Машины загвар бүрийн даац, эзлэхүүн, тоо ширхгийн хязгаар, зардал.
 
 -   **[Тээвэрлэгчийн мэдээлэл (Carrier Information)](carrier-information.md)**
 

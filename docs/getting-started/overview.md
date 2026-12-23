@@ -10,7 +10,7 @@ Web TMS-д холбогдох бүртгэлийг харах боломжтой
 
 ## Цэсний зам
 
-Захиалагч, ачих цэг, хүргэх цэгийн бүртгэлийг [Customer Information](../tms/customer-information.md) хэсгээс харна. Тээвэрлэгч, машин, жолоочийн бүртгэлийг [Carrier Information](../tms/carrier-information.md) хэсгээс харна.
+Захиалагч, ачих цэг, хүргэх цэгийн бүртгэлийг [Customer Information](../tms/customer-information.md) хэсгээс харна. Машины төрлийг [Vehicle Type Management](../tms/vehicle-type-management.md) хэсгээс харна. Тээвэрлэгч, машин, жолоочийн бүртгэлийг [Carrier Information](../tms/carrier-information.md) хэсгээс харна.
 
 ## Алхамууд
 
